@@ -1,6 +1,8 @@
+package Day1;
+
 public class CountDigit {
     public static void main(String[]args){
-        int num = 122345;
+        int num = 1222345;
         int n = 2;
         int count = 0;
         while (num!=0){
